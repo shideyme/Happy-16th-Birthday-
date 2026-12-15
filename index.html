@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 16th Birthday My Asawa 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&family=Great+Vibes&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink:#f28eaa;
+  --deep:#c85b82;
+  --cream:#fff8f3;
+  --purple:#aa96cf;
+  --brown:#634b50;
+  --green:#a5d6a7;
+}
+
+* { margin:0;padding:0;box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:'DM Sans',sans-serif;
+  color:var(--brown);
+  background:var(--cream);
+  overflow-x:hidden;
+}
+button,input { font:inherit; }
+button { cursor:pointer;border:0; }
+
+.scene {
+  display:none;
+  min-height:100svh;
+  width:100%;
+  position:relative;
+  overflow:hidden;
+  padding:55px 20px 35px;
+  align-items:center;
+  justify-content:center;
+  background:
+    radial-gradient(circle at 10% 10%,#ffe4ec,transparent 38%),
+    radial-gradient(circle at 90% 90%,#eee4ff,transparent 40%),
+    #fff9f6;
+}
+.scene.active { display:flex;animation:sceneIn .75s ease both; }
+@keyframes sceneIn {
+  from { opacity:0;transform:translateY(18px); }
+  to { opacity:1;transform:translateY(0); }
+}
+.inner { width:min(100%,620px);margin:auto;text-align:center;position:relative;z-index:2; }
+.script { font-family:'Great Vibes',cursive;color:#d17c9c;font-size:clamp(38px,10vw,58px);line-height:1.2; }
+.heading { font-family:'Playfair Display',serif;color:#795b68;font-size:clamp(32px,9vw,53px);line-height:1.15; }
+.eyebrow { font-size:10px;letter-spacing:3px;font-weight:700;color:#bd8198;margin-bottom:14px; }
+.description { max-width:430px;margin:15px auto;font-size:13px;line-height:1.9;color:#987e88; }
+
+.primary-btn,.secondary-btn {
+  border-radius:50px;padding:14px 24px;font-size:12px;font-weight:700;transition:.3s;
+}
+.primary-btn { color:white;background:linear-gradient(110deg,#dc83a2,#ad91ce);box-shadow:0 9px 23px #d58ba944; }
+.secondary-btn { color:#b17891;background:#f8e8ee; }
+.primary-btn:hover,.secondary-btn:hover { transform:translateY(-3px); }
+.button-row { display:flex;justify-content:center;flex-wrap:wrap;gap:11px;margin-top:25px; }
+.progress { position:absolute;top:18px;left:50%;transform:translateX(-50%);width:min(75%,300px);font-size:10px;color:#b28b9b;letter-spacing:1px; }
+.progress-line { height:4px;background:#f1dce5;border-radius:10px;margin-top:7px;overflow:hidden; }
+.progress-fill { height:100%;background:linear-gradient(90deg,#e38aa9,#b59bd7);border-radius:10px; }
+
+#welcome {
+  min-height:100svh;display:flex;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;isolation:isolate;padding:30px 18px;
+  background:
+    radial-gradient(ellipse at 10% 15%,#ffe0e9,transparent 42%),
+    radial-gradient(ellipse at 90% 20%,#e9e0fa,transparent 42%),
+    radial-gradient(ellipse at 50% 100%,#ffe8d8,transparent 50%),
+    linear-gradient(145deg,#fff9f5,#fff0f5,#f5f0ff);
+}
+#welcome::before {
+  content:"";position:absolute;inset:-50%;z-index:-2;
+  background:conic-gradient(from 0deg,transparent,#ffc4d788,transparent,#d8c8f588,transparent);
+  filter:blur(85px);animation:rotateBg 25s linear infinite;
+}
+@keyframes rotateBg { to { transform:rotate(360deg); } }
+.glow { position:absolute;width:280px;height:280px;border-radius:50%;background:#ffb6cc;filter:blur(100px);opacity:.4;animation:glowMove 7s ease-in-out infinite alternate;pointer-events:none;z-index:-1; }
+.glow.one { top:-100px;left:-100px; }
+.glow.two { bottom:-130px;right:-100px;background:#cbb9f4;animation-delay:-3s; }
+@keyframes glowMove { to { transform:translate(50px,30px) scale(1.3); } }
+#decorations { position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1; }
+.float-item { position:absolute;bottom:-30px;animation:floatUp linear infinite;opacity:0; }
+@keyframes floatUp {
+  0% { transform:translateY(0) rotate(0);opacity:0; }
+  15% { opacity:.7; }
+  85% { opacity:.7; }
+  100% { transform:translateY(-115vh) rotate(360deg);opacity:0; }
+}
+.welcome-content { width:min(100%,440px);text-align:center;position:relative;z-index:2;animation:welcomeIn 1.2s both; }
+@keyframes welcomeIn {
+  from { opacity:0;transform:translateY(40px) scale(.94); }
+  to { opacity:1;transform:translateY(0) scale(1); }
+}
+.top-label { display:inline-flex;gap:8px;padding:9px 17px;border:1px solid white;background:#ffffff80;backdrop-filter:blur(12px);border-radius:50px;color:#b45f7c;font-size:10px;font-weight:700;letter-spacing:3px;animation:labelFloat 3s ease-in-out infinite; }
+@keyframes labelFloat { 50% { transform:translateY(-5px); } }
+.welcome-title { margin-top:24px;line-height:1.02; }
+.welcome-title .small { display:block;font-family:'Great Vibes',cursive;font-size:clamp(42px,12vw,65px);color:#c86c91;transform:rotate(-4deg); }
+.welcome-title .big { display:block;font-family:'Playfair Display',serif;font-size:clamp(43px,12vw,73px);font-weight:800;letter-spacing:-3px;background:linear-gradient(120deg,#d66f98,#a78bc9,#e28ca5);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 7px 10px #d58aa522); }
+.welcome-subtitle { max-width:310px;margin:16px auto 0;color:#987982;font-size:13px;line-height:1.8; }
+.gift-stage { height:205px;display:flex;align-items:center;justify-content:center;position:relative;margin:10px 0; }
+.gift-halo { position:absolute;width:185px;height:185px;border-radius:50%;background:#ffffff70;border:1px solid #ffffffaa;box-shadow:0 0 35px #f3a8c955,inset 0 0 35px #ffffffaa;animation:haloPulse 4s infinite; }
+@keyframes haloPulse { 50% { transform:scale(1.08);opacity:.65; } }
+.gift { width:120px;height:105px;position:relative;margin-top:35px;animation:giftFloat 3s ease-in-out infinite;filter:drop-shadow(0 15px 12px #c66e8c35); }
+@keyframes giftFloat { 50% { transform:translateY(-13px) rotate(2deg); } }
+.gift-box { position:absolute;width:112px;height:75px;bottom:0;left:4px;background:linear-gradient(135deg,#f5a9c1,#d77a9f);border-radius:7px 7px 13px 13px; }
+.gift-box::before { content:"";position:absolute;left:43px;height:100%;width:23px;background:linear-gradient(90deg,#fff0ba,#ffe6a0); }
+.gift-lid { position:absolute;width:126px;height:23px;left:-3px;top:17px;border-radius:7px;background:linear-gradient(135deg,#ffbdd1,#e58bab);z-index:2;transform-origin:left bottom;animation:lidWiggle 3s infinite; }
+@keyframes lidWiggle { 50% { transform:rotate(-5deg) translateY(-4px); } }
+.gift-bow { position:absolute;top:-7px;left:47px;width:26px;height:24px;z-index:3; }
+.gift-bow::before,.gift-bow::after { content:"";position:absolute;width:23px;height:19px;border:7px solid #f6d98f;border-radius:50% 50% 10% 50%; }
+.gift-bow::before { left:-17px;transform:rotate(30deg); }
+.gift-bow::after { right:-17px;transform:rotate(60deg); }
+.gift-sparkle { position:absolute;color:#d9a34e;font-size:22px;animation:sparkle 2s infinite; }
+.sparkle-a { top:25px;left:28%; }
+.sparkle-b { top:60px;right:25%;animation-delay:.8s; }
+.sparkle-c { bottom:20px;left:28%;animation-delay:1.2s; }
+@keyframes sparkle { 50% { opacity:1;transform:scale(1.3) rotate(35deg); } }
+.start-button { position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-width:225px;padding:16px 27px;border-radius:50px;color:white;font-size:13px;font-weight:700;background:linear-gradient(110deg,#dc7c9e,#b494d3);box-shadow:0 12px 30px #d88ba94d;animation:buttonGlow 3s infinite; }
+@keyframes buttonGlow { 50% { box-shadow:0 12px 38px #d88ba977; } }
+.bottom-note { margin-top:22px;color:#b18b99;font-size:10px;letter-spacing:2px; }
+
+#gate { background:radial-gradient(circle at center,#ffe7f0,transparent 60%),linear-gradient(135deg,#fff7f5,#f5edff); }
+.gate-heart { width:150px;height:150px;margin:25px auto;display:grid;place-items:center;font-size:105px;color:#ed8eae;filter:drop-shadow(0 10px 20px #e68eae66);animation:heartBeat 1.8s infinite; }
+@keyframes heartBeat {
+  0%,100% { transform:scale(1); }
+  15% { transform:scale(1.13); }
+  30% { transform:scale(1); }
+  45% { transform:scale(1.08); }
+}
+.nickname-input { display:block;width:min(100%,280px);margin:20px auto 15px;padding:15px 18px;text-align:center;outline:none;border:1px solid #f0c8d8;border-radius:50px;color:#9d637c;background:#ffffffc9;box-shadow:0 8px 22px #d88ba922; }
+.nickname-input:focus { border-color:#d78aa8;box-shadow:0 0 0 4px #f8dce7; }
+.gate-note { font-size:11px;color:#ae8798; }
+
+#birthday { background:linear-gradient(145deg,#fff7f1,#f9edf7); }
+.birthday-card { padding:30px 22px;border-radius:30px;background:#ffffffb8;border:1px solid white;box-shadow:0 20px 60px #c78ca51c;backdrop-filter:blur(12px); }
+.birthday-card img { width:min(100%,290px);height:245px;object-fit:cover;object-position:top center;border-radius:20px;margin:20px auto;display:block;box-shadow:0 12px 28px #a76b8025; }
+.birthday-message { color:#8f7580;font-size:13px;line-height:2;margin-top:12px; }
+.birthday-highlight { font-family:'Great Vibes',cursive;font-size:38px;color:#d17c9c;margin-top:15px; }
+
+.music-card { width:min(100%,360px);margin:25px auto;padding:23px;border-radius:28px;background:#ffffffc7;border:1px solid white;box-shadow:0 20px 50px #b98da51c; }
+.album-art { width:100%;aspect-ratio:1/.85;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#f5b5cc,#c2a8df);display:grid;place-items:center; }
+.album-art img { width:100%;height:100%;object-fit:cover; }
+.song-name { font-family:'Playfair Display',serif;font-size:22px;color:#765968;margin-top:20px; }
+.song-subtitle { font-size:11px;color:#ad8c9b;margin-top:5px; }
+.equalizer { height:35px;display:flex;justify-content:center;align-items:center;gap:4px;margin:15px 0; }
+.equalizer span { width:4px;height:8px;border-radius:5px;background:#d98ba9; }
+.music-card.playing .equalizer span { animation:equalize .6s infinite alternate; }
+.equalizer span:nth-child(2n) { animation-delay:.2s; }
+.equalizer span:nth-child(3n) { animation-delay:.4s; }
+@keyframes equalize { to { height:30px; } }
+.play-button { width:58px;height:58px;border-radius:50%;color:white;font-size:22px;background:linear-gradient(135deg,#e38ca9,#ae91cd);box-shadow:0 8px 20px #d58ba955; }
+.music-status { font-size:10px;color:#ad8c9b;margin-top:14px; }
+
+.gallery-grid { width:min(100%,580px);margin:25px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px; }
+.gallery-item { background:white;padding:8px 8px 13px;border-radius:15px;box-shadow:0 8px 22px #9e74851a;animation:galleryReveal .7s ease both;transition:.3s; }
+.gallery-item:nth-child(3n) { animation-delay:.1s; }
+.gallery-item:nth-child(4n) { animation-delay:.2s; }
+.gallery-item:nth-child(5n) { animation-delay:.3s; }
+.gallery-item:nth-child(6n) { animation-delay:.4s; }
+.gallery-item:nth-child(7n) { animation-delay:.5s; }
+.gallery-item:nth-child(8n) { animation-delay:.6s; }
+.gallery-item:nth-child(9n) { animation-delay:.7s; }
+.gallery-item:nth-child(10n) { animation-delay:.8s; }
+@keyframes galleryReveal { from { opacity:0;transform:translateY(25px); } to { opacity:1;transform:translateY(0); } }
+.gallery-item:hover { transform:translateY(-6px) scale(1.02); }
+.gallery-item img { width:100%;aspect-ratio:1/1.12;object-fit:cover;display:block;border-radius:10px;cursor:pointer;background:#f8e8ef; }
+.gallery-caption { font-family:'Great Vibes',cursive;font-size:21px;color:#bd7893;text-align:center;padding-top:8px; }
+.lightbox { position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px;background:#251a28ed; }
+.lightbox.show { display:flex; }
+.lightbox img { max-width:100%;max-height:78vh;object-fit:contain;border-radius:12px; }
+.close-lightbox { position:absolute;top:20px;right:20px;width:42px;height:42px;border-radius:50%;color:white;background:#ffffff25;font-size:23px; }
+
+#letter { background:linear-gradient(145deg,#fff7f1,#f9edfa); }
+.envelope-area { width:100%;height:260px;display:grid;place-items:center;perspective:900px;margin:15px auto; }
+.envelope { width:min(300px,85vw);height:190px;position:relative;background:#eaa3ba;border-radius:8px;box-shadow:0 18px 30px #ad6b852e;cursor:pointer;transition:.6s; }
+.envelope::before { content:"";position:absolute;inset:0;background:#f4c2d1;clip-path:polygon(0 0,50% 58%,100% 0);transform-origin:top;transition:.7s;z-index:4; }
+.envelope::after { content:"";position:absolute;inset:0;background:#e18aa9;clip-path:polygon(0 100%,50% 48%,100% 100%);z-index:3; }
+.envelope.open::before { transform:rotateX(180deg);z-index:1; }
+.envelope-heart { position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:5;font-size:42px;color:#fff8f5;text-shadow:0 3px 10px #a64c7055;animation:heartBeat 1.8s infinite; }
+.envelope.open .envelope-heart { opacity:0; }
+.envelope-hint { font-size:11px;color:#b18b99;margin-top:5px; }
+.letter-paper { display:none;width:min(100%,440px);padding:30px 23px;margin:15px auto;border-radius:12px;background:#fffdf8;border:1px solid #f2dfd5;box-shadow:0 15px 35px #9b6b7c22;text-align:left;position:relative;animation:paperOpen .8s ease both; }
+.letter-paper.show { display:block; }
+@keyframes paperOpen { from { opacity:0;transform:translateY(35px) scale(.92); } to { opacity:1;transform:translateY(0) scale(1); } }
+.letter-paper::before { content:"";position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,#eaa4bb,#c1a8dc,#a5d6a7);border-radius:12px 12px 0 0; }
+.letter-paper h3 { font-family:'Great Vibes',cursive;font-size:35px;color:#c87997;margin-bottom:15px; }
+.letter-text { font-size:13px;line-height:2;color:#806b72;white-space:pre-line;min-height:130px; }
+.letter-signature { font-family:'Great Vibes',cursive;color:#cb7898;font-size:30px;margin-top:20px;text-align:right; }
+
+#open-when { background:linear-gradient(145deg,#fff6f4,#f2eaff); }
+.openwhen-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;width:min(100%,500px);margin:25px auto; }
+.openwhen-card { min-height:145px;padding:20px 12px;border-radius:20px;background:#ffffffc9;border:1px solid white;box-shadow:0 10px 25px #b98da51c;color:#795d6a;transition:.3s; }
+.openwhen-card:hover { transform:translateY(-5px); }
+.openwhen-icon { display:block;font-size:32px;margin-bottom:10px; }
+.openwhen-card strong { display:block;font-family:'Playfair Display',serif;font-size:15px; }
+.openwhen-card small { display:block;color:#a48794;font-size:10px;margin-top:6px; }
+.openwhen-message { display:none;width:min(100%,440px);padding:25px 22px;margin:18px auto;border-radius:22px;background:#fffdfb;border:1px solid white;box-shadow:0 12px 35px #b98da51c;animation:paperOpen .5s ease both; }
+.openwhen-message.show { display:block; }
+.openwhen-message h3 { font-family:'Great Vibes',cursive;font-size:34px;color:#c87997;margin-bottom:12px; }
+.openwhen-message p { font-size:13px;line-height:2;color:#806b72;white-space:pre-line; }
+
+#wishes { background:radial-gradient(circle at 10% 10%,#ffe5ed,transparent 40%),radial-gradient(circle at 90% 90%,#eee5ff,transparent 40%),#fff9f6; }
+.wishes-list { width:min(100%,470px);margin:25px auto;display:grid;gap:13px;text-align:left; }
+.wish-item { display:flex;align-items:flex-start;gap:13px;padding:17px;border-radius:18px;background:#ffffffc9;border:1px solid white;box-shadow:0 8px 22px #b98da51c; }
+.wish-icon { font-size:25px;flex-shrink:0; }
+.wish-item p { color:#806b72;font-size:12px;line-height:1.9; }
+.wish-item strong { display:block;color:#bd7893;font-family:'Playfair Display',serif;font-size:14px;margin-bottom:4px; }
+
+#surprise { background:radial-gradient(circle at center,#ffe1ec,transparent 55%),linear-gradient(145deg,#fff7f5,#f0eaff); }
+.surprise-heart { font-size:65px;display:block;margin:10px auto;animation:heartBeat 1.5s infinite; }
+.frame-card { width:min(100%,330px);margin:25px auto;padding:13px 13px 22px;background:#fff;border-radius:15px;box-shadow:0 18px 45px #a86d8529;transform:rotate(-2deg);animation:frameFloat 4s ease-in-out infinite; }
+@keyframes frameFloat { 50% { transform:rotate(2deg) translateY(-8px); } }
+.frame-card img { width:100%;height:230px;object-fit:cover;border-radius:8px; }
+.frame-caption { font-family:'Great Vibes',cursive;font-size:29px;color:#c87997;margin-top:12px; }
+
+#games { background:linear-gradient(145deg,#fff7f5,#f0eaff); }
+.game-menu { display:grid;gap:13px;width:min(100%,400px);margin:25px auto; }
+.game-choice { display:flex;align-items:center;gap:15px;text-align:left;padding:17px;border-radius:18px;color:#795d6a;background:#ffffffc9;border:1px solid white;box-shadow:0 8px 25px #b98da51c;transition:.3s; }
+.game-choice:hover { transform:translateY(-4px); }
+.game-icon { width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:#fbe4ed;font-size:25px;flex-shrink:0; }
+.game-choice strong { display:block;font-family:'Playfair Display',serif;font-size:16px; }
+.game-choice small { display:block;color:#a48794;font-size:11px;margin-top:4px; }
+.game-panel { display:none;width:min(100%,450px);margin:22px auto;padding:22px;background:#ffffffc9;border:1px solid white;border-radius:23px;box-shadow:0 12px 35px #b98da51c; }
+.game-panel.show { display:block;animation:sceneIn .5s ease both; }
+.game-status { color:#9c7889;font-size:12px;margin:12px 0; }
+
+.memory-board { display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:18px; }
+.memory-card { position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#eaa5bd,#b6a0d4);border:2px solid white;cursor:pointer;box-shadow:0 4px 12px #a66e841c; }
+.memory-card img { width:100%;height:100%;object-fit:cover;display:none; }
+.memory-card .card-back { position:absolute;inset:0;display:grid;place-items:center;color:white;font-size:27px; }
+.memory-card.flipped img,.memory-card.matched img { display:block; }
+.memory-card.flipped .card-back,.memory-card.matched .card-back { display:none; }
+.memory-card.matched { border-color:#a5d6a7;opacity:.75; }
+
+.fill-heart { font-size:100px;color:#e98eae;display:block;margin:10px auto;transition:.2s; }
+.fill-heart.pulse { animation:heartBeat .35s; }
+.fill-progress { height:10px;background:#f4dce7;border-radius:20px;overflow:hidden;margin:18px 0; }
+.fill-progress div { height:100%;width:0;background:linear-gradient(90deg,#ed91b0,#b59bd7);transition:.25s;border-radius:20px; }
+
+.sequence-display { display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:20px 0;min-height:50px; }
+.sequence-heart { width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#f7e2ed;color:#d17c9c;font-size:22px; }
+.sequence-buttons { display:flex;justify-content:center;gap:10px;flex-wrap:wrap; }
+.sequence-buttons button { width:58px;height:58px;border-radius:17px;font-size:24px;color:white;background:linear-gradient(135deg,#e69bb7,#ae9bd1);transition:.2s; }
+.sequence-buttons button:active { transform:scale(.9); }
+.sequence-buttons button:disabled { opacity:.55; }
+
+#win { background:radial-gradient(circle at center,#fff0c9,transparent 55%),linear-gradient(145deg,#fff8f2,#f7edff); }
+.win-star { font-size:75px;display:block;margin-bottom:15px;animation:starSpin 5s linear infinite; }
+@keyframes starSpin { to { transform:rotate(360deg); } }
+.win-card { padding:32px 22px;background:#ffffffb8;border:1px solid white;border-radius:28px;box-shadow:0 20px 55px #c78ca51c; }
+
+#dream { color:white;background:radial-gradient(circle at 20% 20%,#4b477a,transparent 35%),radial-gradient(circle at 80% 80%,#604a78,transparent 40%),linear-gradient(150deg,#17162e,#302345,#49314d); }
+#dream .heading { color:#fff1f7; }
+#dream .script { color:#f6b5d0; }
+#dream .description { color:#e3ccda; }
+#stars { position:absolute;inset:0;overflow:hidden;pointer-events:none; }
+.star { position:absolute;color:#fff4d5;animation:twinkle 2s ease-in-out infinite alternate; }
+@keyframes twinkle { from { opacity:.15;transform:scale(.6); } to { opacity:1;transform:scale(1.2); } }
+.moon { width:100px;height:100px;border-radius:50%;background:#fff0c8;box-shadow:0 0 40px #ffe9b888,0 0 90px #ffe9b855;margin:0 auto 30px;position:relative; }
+.moon::after { content:"";position:absolute;width:90px;height:90px;border-radius:50%;background:#28213e;top:-13px;left:24px; }
+
+#final { background:radial-gradient(circle at 50% 20%,#ffe1ec,transparent 45%),radial-gradient(circle at 90% 90%,#e6dcfa,transparent 45%),#fff9f6; }
+.final-card { width:min(100%,480px);padding:35px 24px;border:1px solid white;border-radius:30px;background:#ffffffb8;box-shadow:0 20px 60px #c78ca51f; }
+.final-heart { font-size:55px;display:inline-block;animation:heartBeat 2s infinite;margin-bottom:15px; }
+.final-message { color:#8c707d;font-size:13px;line-height:2;margin-top:18px; }
+.final-signature { font-family:'Great Vibes',cursive;color:#d17b9c;font-size:38px;margin-top:25px; }
+
+.confetti { position:fixed;z-index:30;top:-15px;pointer-events:none;animation:confettiFall linear forwards; }
+@keyframes confettiFall { to { transform:translateY(110vh) rotate(720deg);opacity:0; } }
+
+@media(min-width:650px) { .gallery-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media(max-width:380px) {
+  .welcome-title .big { letter-spacing:-2px; }
+  .memory-board { gap:6px; }
+  .gallery-grid { gap:9px; }
+  .openwhen-grid { gap:8px; }
+  .openwhen-card { padding:16px 8px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important; }
+}
+</style>
+</head>
+
+<body>
+
+<section id="welcome">
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+  <div id="decorations"></div>
+  <div class="welcome-content">
+    <div class="top-label">✦ A LITTLE GIFT FOR YOU ✦</div>
+    <h1 class="welcome-title">
+      <span class="small">A special day for</span>
+      <span class="big">Someone Special💛</span>
+    </h1>
+    <p class="welcome-subtitle">
+      Today is all about celebrating you.
+      A little surprise, a few memories,
+      and lots of happiness waiting inside.
+    </p>
+    <div class="gift-stage">
+      <div class="gift-halo"></div>
+      <span class="gift-sparkle sparkle-a">✧</span>
+      <span class="gift-sparkle sparkle-b">✦</span>
+      <span class="gift-sparkle sparkle-c">✧</span>
+      <div class="gift">
+        <div class="gift-bow"></div>
+        <div class="gift-lid"></div>
+        <div class="gift-box"></div>
+      </div>
+    </div>
+    <button class="start-button" onclick="startExperience()">Open Your Surprise🤍</button>
+    <p class="bottom-note">MADE WITH LOVE</p>
+  </div>
+</section>
+
+<section class="scene" id="gate">
+  <div class="inner">
+    <div class="eyebrow">BEFORE WE BEGIN ✦</div>
+    <h2 class="heading">A little question...</h2>
+    <p class="description">This surprise was made for someone special. Type the nickname you gave to me;).</p>
+    <div class="gate-heart">♥</div>
+    <input class="nickname-input" id="nickname" type="text" maxlength="25" placeholder="What nickname you gave to me;)">
+    <p class="gate-note">HINT: I search it's meaning;)</p>
+    <div class="button-row">
+      <button class="primary-btn" onclick="openBirthday()">Continue^^</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="birthday">
+  <div class="progress">01 / 09<div class="progress-line"><div class="progress-fill" style="width:11%"></div></div></div>
+  <div class="inner">
+    <div class="eyebrow">TODAY IS YOUR DAY, HAPPY BIRTHDAY ✦</div>
+    <div class="birthday-card">
+      <div class="script" id="birthday-script">A celebration of you</div>
+      <h2 class="heading">Happy Birthday!</h2>
+      <img src="card-photo.jpg" alt="Birthday photo">
+      <p class="birthday-message">
+        Another beautiful year, another chapter,
+        and countless new memories waiting to happen.
+        May your day be filled with laughter,
+        warmth, and everything that makes you happy.
+      </p>
+      <div class="birthday-highlight">You deserve the best💓</div>
+    </div>
+    <div class="button-row">
+      <button class="secondary-btn" onclick="goTo('gate')">← Back</button>
+      <button class="primary-btn" onclick="goTo('music')">Next →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="music">
+  <div class="progress">02 / 09<div class="progress-line"><div class="progress-fill" style="width:22%"></div></div></div>
+  <div class="inner">
+    <div class="eyebrow">A SONG YOU♫</div>
+    <h2 class="heading">our theme song in Instagram;)</h2>
+    <p class="description">Some songs become special because of the memories we connect with them. This one is for you.</p>
+    <div class="music-card" id="music-card">
+      <div class="album-art"><img src="song-photo.jpg" alt="Song picture"></div>
+      <h3 class="song-name">Kasama Kita</h3>
+      <p class="song-subtitle">Tap until it plays^^</p>
+      <div class="equalizer">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <button class="play-button" id="play-button" onclick="toggleMusic()">▶</button>
+      <p class="music-status" id="music-status">Tap to play the song💚</p>
+    </div>
+    <div class="button-row">
+      <button class="secondary-btn" onclick="goTo('birthday')">← Back</button>
+      <button class="primary-btn" onclick="goTo('gallery')">Our Memories →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="gallery">
+  <div class="progress">03 / 09<div class="progress-line"><div class="progress-fill" style="width:33%"></div></div></div>
+  <div class="inner">
+    <div class="eyebrow">A COLLECTION OF MOMENTS ✿</div>
+    <h2 class="heading">Little moments,</h2>
+    <div class="script">beautiful memories💛</div>
+    <p class="description">each one holding a moment worth remembering;) Tap any picture to see it bigger^^</p>
+    <div class="gallery-grid">
+      <div class="gallery-item" onclick="openPhoto(1)"><img src="gallery1.jpg" alt="Memory 1" loading="lazy"><div class="gallery-caption">From</div></div>
+      <div class="gallery-item" onclick="openPhoto(2)"><img src="gallery2.jpg" alt="Memory 2" loading="lazy"><div class="gallery-caption">School</div></div>
+      <div class="gallery-item" onclick="openPhoto(3)"><img src="gallery3.jpg" alt="Memory 3" loading="lazy"><div class="gallery-caption">Hallways</div></div>
+      <div class="gallery-item" onclick="openPhoto(4)"><img src="gallery4.jpg" alt="Memory 4" loading="lazy"><div class="gallery-caption">to</div></div>
+      <div class="gallery-item" onclick="openPhoto(5)"><img src="gallery5.jpg" alt="Memory 5" loading="lazy"><div class="gallery-caption">Happy</div></div>
+      <div class="gallery-item" onclick="openPhoto(6)"><img src="gallery6.jpg" alt="Memory 6" loading="lazy"><div class="gallery-caption">Days;)</div></div>
+      <div class="gallery-item" onclick="openPhoto(7)"><img src="gallery7.jpg" alt="Memory 7" loading="lazy"><div class="gallery-caption">Grateful</div></div>
+      <div class="gallery-item" onclick="openPhoto(8)"><img src="gallery8.jpg" alt="Memory 8" loading="lazy"><div class="gallery-caption">to</div></div>
+      <div class="gallery-item" onclick="openPhoto(9)"><img src="gallery9.jpg" alt="Memory 9" loading="lazy"><div class="gallery-caption">met</div></div>
+      <div class="gallery-item" onclick="openPhoto(10)"><img src="gallery10.jpg" alt="Memory 10" loading="lazy"><div class="gallery-caption">you🤍</div></div>
+    </div>
+    <p class="description">♡ Each picture tells its own story ♡</p>
+    <div class="button-row">
+      <button class="secondary-btn" onclick="goTo('music')">← Back</button>
+      <button class="primary-btn" onclick="goTo('letter')">Letter For You🤍 →</button>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="closePhoto()">
+  <button class="close-lightbox" onclick="closePhoto()">×</button>
+  <img id="lightbox-image" src="" alt="Selected memory">
+</div>
+
+<section class="scene" id="letter">
+  <div class="progress">04 / 09<div class="progress-line"><div class="progress-fill" style="width:44%"></div></div></div>
+  <div class="inner">
+    <div class="eyebrow">LETTER FOR YOU🤍</div>
+    <h2 class="heading">Something for you;)</h2>
+    <p class="description">There are words that deserve a special place;) Open this little envelope to read them^^</p>
+    <div class="envelope-area">
+      <div class="envelope" id="envelope" onclick="openLetter()"><div class="envelope-heart">TAP</div></div>
+    </div>
+    <p class="envelope-hint" id="envelope-hint">Tap the envelope to open it 💛</p>
+    <div class="letter-paper" id="letter-paper">
+      <h3>Dear You,</h3>
+      <p class="letter-text" id="typed-letter"></p>
+      <div class="letter-signature">baobéi🤍</div>
+    </div>
+    <div class="button-row">
+      <button class="secondary-btn" onclick="goTo('gallery')">← Back</button>
+      <button class="primary-btn" onclick="goTo('open-when')">Open When... →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="open-when">
+  <div class="progress">05 / 11<div class="progress-line"><div class="progress-fill" style="width:45%"></div></div></div>
+  <div class="inner">
+    <div class="eyebrow"> NOTES FOR YOU 💌</div>
+    <h2 class="heading">Open When...</h2>
+    <p class="description">Choose a little envelope depending on how you're feeling. There's a message waiting for you inside each one💓</p>
+
+    <div class="openwhen-grid">
+      <button class="openwhen-card" onclick="showOpenWhen(0)">
+        <span class="openwhen-icon">🥺</span>
+        <strong>You're Sad</strong>
+        <small>Open when you need comfort</small>
+      </button>
+
+      <button class="openwhen-card" onclick="showOpenWhen(1)">
+        <span class="openwhen-icon">😊</span>
+        <strong>You're Happy</strong>
+        <small>Open when you're smiling</small>
+      </button>
+
+      <button class="openwhen-card" onclick="showOpenWhen(2)">
+        <span class="openwhen-icon">😴</span>
+        <strong>You Can't Sleep</strong>
+        <small>Open before bedtime</small>
+      </button>
+
+      <button class="openwhen-card" onclick="showOpenWhen(3)">
+        <span class="openwhen-icon">💪</span>
+        <strong>You Need Strength</strong>
+        <small>Open when things feel difficult</small>
+      </button>
+
+      <button class="openwhen-card" onclick="showOpenWhen(4)">
+        <span class="openwhen-icon">💭</span>
+        <strong>You Miss Me</strong>
+        <small>Open when you need a reminder</small>
+      </button>
+
+      <button class="openwhen-card" onclick="showOpenWhen(5)">
+        <span class="openwhen-icon">🎂</span>
+        <strong>It's Your Birthday</strong>
+        <small>Open on your special day</small>
+      </button>
+    </div>
+
+    <div class="openwhen-message" id="openwhen-message">
+      <h3 id="openwhen-title"></h3>
+      <p id="openwhen-text"></p>
+      <div class="button-row">
+        <button class="secondary-btn" onclick="closeOpenWhen()">Close Note💚</button>
+      </div>
+    </div>
+
+    <div class="button-row">
+      <button class="secondary-btn" onclick="goTo('letter')">← Back</button>
+      <button class="primary-btn" onclick="goTo('wishes')">Birthday Wishes →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="wishes">
+  <div class="progress">06 / 11<div class="progress-line"><div class="progress-fill" style="width:55%"></div></div></div>
+  <div class="inner">
+    <div class="eyebrow">A THOUSAND WISHES ✨</div>
+    <h2 class="heading">For Your New Chapter</h2>
+    <div class="script">A wish for you ♡</div>
+    <p class="description">
+      A new year of life means new chances, new memories, and more reasons to smile.
+      Here are some wishes I hope come true for you.
+    </p>
+
+    <div class="wishes-list">
+      <div class="wish-item">
+        <span class="wish-icon">🌷</span>
+        <p><strong>More Happiness</strong>
+        May your days be filled with genuine smiles, peaceful moments, and little things that make life beautiful.</p>
+      </div>
+
+      <div class="wish-item">
+        <span class="wish-icon">🌟</span>
+        <p><strong>More Success</strong>
+        May you reach your goals, achieve your dreams, and always be proud of how far you have come.</p>
+      </div>
+
+      <div class="wish-item">
+        <span class="wish-icon">🦋</span>
+        <p><strong>More Growth</strong>
+        May every experience teach you something valuable and help you become an even stronger person.</p>
+      </div>
+
+      <div class="wish-item">
+        <span class="wish-icon">☀️</span>
+        <p><strong>More Peace</strong>
+        May you find comfort on difficult days and remember that you deserve rest, kindness, and understanding.</p>
+      </div>
+
+      <div class="wish-item">
+        <span class="wish-icon">💐</span>
+        <p><strong>More Beautiful Memories</strong>
+        May you experience new adventures, meet wonderful people, and collect moments worth remembering.</p>
+      </div>
+
+      <div class="wish-item">
+        <span class="wish-icon">💗</span>
+        <p><strong>Everything You Deserve</strong>
+        May life bring you opportunities, good health, meaningful friendships, and countless reasons to keep going.</p>
+      </div>
+    </div>
+
+    <div class="script" style="font-size:36px;margin-top:15px;">You deserve all beautiful things🤍</div>
+
+    <div class="button-row">
+      <button class="secondary-btn" onclick="goTo('open-when')">← Back</button>
+      <button class="primary-btn" onclick="goTo('surprise')">One More Surprise →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="surprise">
+  <div class="progress">07 / 11<div class="progress-line"><div class="progress-fill" style="width:64%"></div></div></div>
+  <div class="inner">
+    <div class="eyebrow">ONE MORE LITTLE SURPRISE ✨</div>
+    <span class="surprise-heart">💗</span>
+    <h2 class="heading">A moment to keep</h2>
+    <p class="description">Some memories deserve to be framed. Here's one more little reminder of this special day^^</p>
+    <div class="frame-card">
+      <img src="frame-photo.jpg" alt="Special framed photo">
+      <div class="frame-caption">October 02, 2026.</div>
+    </div>
+    <div class="button-row">
+      <button class="secondary-btn" onclick="goTo('wishes')">← Back</button>
+      <button class="primary-btn" onclick="goTo('games')">Play a Little Game →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="games">
+  <div class="progress">08 / 11<div class="progress-line"><div class="progress-fill" style="width:73%"></div></div></div>
+  <div class="inner">
+    <div class="eyebrow">A LITTLE PLAY TIME 🎮</div>
+    <h2 class="heading">Let's have some fun!</h2>
+    <p class="description">Three tiny challenges are waiting. Complete them to unlock the next surprise.</p>
+    <div class="game-menu">
+      <button class="game-choice" onclick="openGame('memory-game')">
+        <span class="game-icon">🧩</span>
+        <span><strong>Memory of Us</strong><small>Match the matching pictures.</small></span>
+      </button>
+      <button class="game-choice" onclick="openGame('fill-game')">
+        <span class="game-icon">💗</span>
+        <span><strong>Fill My Heart</strong><small>Tap the heart 15 times.</small></span>
+      </button>
+      <button class="game-choice" onclick="openGame('sequence-game')">
+        <span class="game-icon">🤔</span>
+        <span><strong>Heart Sequence</strong><small>Remember the heart pattern.</small></span>
+      </button>
+    </div>
+    <p class="game-status" id="game-completion">Completed: 0 / 3 games</p>
+    <div class="button-row">
+      <button class="secondary-btn" onclick="goTo('surprise')">← Back</button>
+      <button class="primary-btn" onclick="checkGames()">Continue →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="memory-game">
+  <div class="inner">
+    <div class="eyebrow">GAME 1 OF 3</div>
+    <h2 class="heading">Memory of Us</h2>
+    <p class="description">Find all the matching photo pairs.</p>
+    <div class="game-panel show">
+      <div class="game-status" id="memory-status">Matches: 0 / 4</div>
+      <div class="memory-board" id="memory-board"></div>
+      <div class="button-row"><button class="secondary-btn" onclick="goTo('games')">← Game Menu</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="fill-game">
+  <div class="inner">
+    <div class="eyebrow">GAME 2 OF 3</div>
+    <h2 class="heading">Fill My Heart</h2>
+    <p class="description">Tap the heart 15 times to fill it with love!</p>
+    <div class="game-panel show">
+      <div class="fill-heart" id="fill-heart">♡</div>
+      <div class="game-status" id="fill-status">0 / 15 taps</div>
+      <div class="fill-progress"><div id="fill-bar"></div></div>
+      <button class="primary-btn" id="tap-heart-btn" onclick="tapHeart()">Tap the Heart</button>
+      <div class="button-row"><button class="secondary-btn" onclick="goTo('games')">← Game Menu</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="sequence-game">
+  <div class="inner">
+    <div class="eyebrow">GAME 3 OF 3</div>
+    <h2 class="heading">Heart Sequence</h2>
+    <p class="description">Watch the pattern, then repeat it in the same order.</p>
+    <div class="game-panel show">
+      <div class="game-status" id="sequence-status">Level 1 / 3</div>
+      <div class="sequence-display" id="sequence-display"></div>
+      <div class="sequence-buttons">
+        <button onclick="sequenceTap(0)">💗</button>
+        <button onclick="sequenceTap(1)">🤍</button>
+        <button onclick="sequenceTap(2)">💛</button>
+        <button onclick="sequenceTap(3)">💚</button>
+      </div>
+      <p class="game-status" id="sequence-message">Press Start to begin.</p>
+      <button class="primary-btn" id="sequence-start" onclick="startSequence()">Start Game</button>
+      <div class="button-row"><button class="secondary-btn" onclick="goTo('games')">← Game Menu</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="win">
+  <div class="inner">
+    <div class="win-card">
+      <span class="win-star">🌟</span>
+      <div class="eyebrow">YOU DID IT!</div>
+      <h2 class="heading">All games completed!</h2>
+      <div class="script">You're amazing</div>
+      <p class="description">You made it through every little challenge. Here's another surprise waiting just for you.</p>
+      <button class="primary-btn" onclick="goTo('dream')">See What's Next →</button>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="dream">
+  <div id="stars"></div>
+  <div class="inner">
+    <div class="moon"></div>
+    <div class="eyebrow">A QUIET LITTLE MOMENT🌟</div>
+    <h2 class="heading">Look at the stars...</h2>
+    <div class="script">and make a wish.</div>
+    <p class="description">May every little dream find its way to you. May the days ahead be filled with light, hope, and beautiful beginnings.</p>
+    <div class="button-row"><button class="primary-btn" onclick="goTo('final')">One Last Message ♡</button></div>
+  </div>
+</section>
+
+<section class="scene" id="final">
+  <div class="progress">11 / 11<div class="progress-line"><div class="progress-fill" style="width:100%"></div></div></div>
+  <div class="inner">
+    <div class="final-card">
+      <div class="final-heart">💛</div>
+      <div class="eyebrow">A FINAL WISH FOR YOU</div>
+      <h2 class="heading">Here's to your next chapter.</h2>
+      <p class="final-message" id="final-message">
+        As you turn 16, I hope life welcomes you with beautiful surprises, peaceful days, genuine happiness, and countless reasons to smile. May this new chapter bring you closer to your dreams and give you the courage to overcome every challenge that comes your way^^
+        <br><br>
+        Never stop believing in yourself. Keep growing, keep dreaming, and never lose the beautiful little things that make you who you are;) I hope you discover more of what makes you happy, find strength in difficult moments, and always remember how much you are appreciated🤍
+        <br><br>
+        If there's one thing I wish for you, it's that you never forget your worth^^ You deserve happiness that feels genuine, love that brings you peace, and a life filled with moments you'll always look back on with a smile;)
+        <br><br>
+        No matter what the future holds, I hope you continue becoming the person you've always wanted to be^^ I'm always rooting for you and wishing you nothing but the best.
+
+Happy 16th Birthday, my madam baby! May all your wishes come true and more birthday to come^^
+
+      </p>
+      <div class="final-signature">baobéi 🤍</div>
+      <button class="primary-btn" onclick="replayExperience()">↻ Watch Again</button>
+    </div>
+  </div>
+</section>
+
+<audio id="birthday-song" src="your-song.mp3" preload="none"></audio>
+
+<script>
+const decorationBox = document.getElementById("decorations");
+const symbols = ["💛","🤍","✧","💚","💓","✨","🌸"];
+
+for (let i=0; i<25; i++) {
+  const item = document.createElement("span");
+  item.className = "float-item";
+  item.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+  item.style.left = Math.random()*100+"%";
+  item.style.fontSize = (12+Math.random()*19)+"px";
+  item.style.animationDuration = (9+Math.random()*13)+"s";
+  item.style.animationDelay = (Math.random()*12)+"s";
+  decorationBox.appendChild(item);
+}
+
+const allScenes = document.querySelectorAll(".scene");
+
+function startExperience() {
+  goTo("gate");
+  createConfetti();
+}
+
+function goTo(id) {
+  document.getElementById("welcome").style.display = "none";
+  allScenes.forEach(scene => scene.classList.remove("active"));
+
+  const target = document.getElementById(id);
+  if (target) target.classList.add("active");
+
+  window.scrollTo({top:0,behavior:"smooth"});
+
+  if (id==="final" || id==="win") createConfetti();
+  if (id==="gallery") refreshGalleryAnimation();
+  if (id==="dream") createStars();
+}
+
+function openBirthday() {
+  const name = document.getElementById("nickname").value.trim().toLowerCase();
+
+  if (name !== "baobéi") {
+    document.getElementById("nickname").value = "";
+    document.getElementById("nickname").placeholder = "Try again, madam baby!";
+    document.getElementById("nickname").focus();
+    return;
+  }
+
+  document.getElementById("birthday-script").textContent = "Happy Birthday, Madam Baby!";
+  goTo("birthday");
+  createConfetti();
+  }
+
+const audio = document.getElementById("birthday-song");
+const playButton = document.getElementById("play-button");
+const musicCard = document.getElementById("music-card");
+const musicStatus = document.getElementById("music-status");
+
+function toggleMusic() {
+  if (audio.paused) {
+    audio.play().then(() => {
+      playButton.textContent = "Ⅱ";
+      musicCard.classList.add("playing");
+      musicStatus.textContent = "Now playing... ♫";
+    }).catch(() => {
+      musicStatus.textContent = "TAP, TAP, TAP";
+    });
+  } else {
+    audio.pause();
+  }
+}
+
+audio.addEventListener("pause", () => {
+  playButton.textContent = "▶";
+  musicCard.classList.remove("playing");
+  if (!audio.ended) musicStatus.textContent = "Music paused";
+});
+
+audio.addEventListener("ended", () => {
+  playButton.textContent = "▶";
+  musicCard.classList.remove("playing");
+  musicStatus.textContent = "Song finished. Play again? ";
+});
+
+function openPhoto(number) {
+  document.getElementById("lightbox-image").src = "gallery" + number + ".jpg";
+  document.getElementById("lightbox").classList.add("show");
+  document.body.style.overflow = "hidden";
+}
+
+function closePhoto() {
+  document.getElementById("lightbox").classList.remove("show");
+  document.body.style.overflow = "";
+}
+
+document.getElementById("lightbox-image").addEventListener("click",e=>{
+  e.stopPropagation();
+});
+
+document.addEventListener("keydown",e=>{
+  if (e.key==="Escape") closePhoto();
+});
+
+function refreshGalleryAnimation() {
+  document.querySelectorAll(".gallery-item").forEach(item=>{
+    item.style.animation="none";
+    item.offsetHeight;
+    item.style.animation="";
+  });
+}
+
+const letterContent =
+`Today is a special reminder of how beautiful it is that you exist. I hope you never forget how much you matter, how deeply you are appreciated, and how deserving you are of all the good things life has to offer.
+
+May your days be filled with genuine happiness, peaceful moments, unforgettable memories, and people who make you feel loved and valued. I hope life gives you countless reasons to smile, even on the days when things don't go as plannthing. As you turn another year older, I hope you continue to grow into the person you've always dreamed of becoming. Never doubt your abilities, never be afraid to chase your dreams, and never forget that you are capable of achieving wonderful things.
+
+Thank you for being you. Thank you for your existence, for the little things you do, and for simply being someone worth celebrating. I'm truly grateful to have you in my life, and I hope this new chapter brings you more happiness, beautiful opportunities, and everything your heart has been wishing for.
+
+You deserve a life filled with love, laughter, and moments you'll always want to remember.
+
+‎Happy 16th Birthday, My Asawa! May this year be one of your most beautiful chapters yet. Always remember that you are special, appreciated, and loved more than words could ever express🤍 `;
+
+let letterTimer = null;
+
+function openLetter() {
+  const envelope = document.getElementById("envelope");
+  const paper = document.getElementById("letter-paper");
+  const hint = document.getElementById("envelope-hint");
+  const typed = document.getElementById("typed-letter");
+
+  if (envelope.classList.contains("open")) return;
+
+  envelope.classList.add("open");
+  hint.textContent = "Your letter is opening...";
+
+  setTimeout(()=>{
+    paper.classList.add("show");
+    hint.textContent = "A message from you ";
+    typeLetter(typed);
+  },650);
+}
+
+function typeLetter(element) {
+  clearInterval(letterTimer);
+  element.textContent = "";
+  let index = 0;
+
+  letterTimer = setInterval(()=>{
+    element.textContent += letterContent.charAt(index);
+    index++;
+    if (index>=letterContent.length) clearInterval(letterTimer);
+  },24);
+}
+
+const openWhenNotes = [
+  {
+    title:"Open When You're Sad 🥺",
+    text:`Madam baby, It's okay to have days when everything feels a little too heavy. You don't always have to be strong, and you don't have to pretend that everything is fine. Allow yourself to feel, take your time, and remember that you are never alone;) I'm always here to listen, understand, and remind you how wonderful you are^^ No matter what you're going through, I hope you never forget how much you are loved. You don't have to figure everything out today. One day at a time, okay? I believe in you, always.`
+  },
+  {
+    title:"Open When You're Happy 😊",
+    text:`I hope you know how much I love seeing you happy. Your smile, your laughter, and the little things that make your eyes light up are some of my favorite things^^ Seeing you enjoy life makes me genuinely happy, too. I hope you never run out of reasons to smile and that life continues to give you beautiful moments worth remembering. You deserve happiness that stays, laughter that comes naturally, and days that make you feel grateful to be alive;) And I hope I get to be part of many of those moments. `
+  },
+  {
+    title:"Open When You Can't Sleep 🌙",
+    text:`Madam baby, If you're reading this because sleep isn't coming easily, I hope these words bring you a little comfort. Take a deep breath and let today come to an end. Whatever happened, whatever you couldn't finish, and whatever is still on your mind can wait until tomorrow^^ You've done enough for today, and I'm proud of you for making it through;) I wish I could remind you in person how loved and precious you are. For now, let your mind rest and allow yourself a peaceful night. May your dreams be gentle and your tomorrow be brighter. Goodnight, Sleepwell, and Sweetdreams Madam baby ko.🤍`
+  },
+  {
+    title:"Open When You Need Strength 💪",
+    text:`I know things may feel overwhelming right now, and it's okay to have difficult days. But please never forget just how strong you are... You've made it through so many challenges before, and I know you can get through this one, too^^ Take your time, breathe, and remember that you don't have to figure everything out all at once;) Just take things one step at a time. You don't have to be strong every single moment because it's okay to feel tired sometimes. And no matter what happens, remember that you're never alone. I'm always here, and I'll always be cheering you on^^ We'll face every challenge together. I believe in you more than you know;)`
+  },
+  {
+    title:"Open When You Miss Me🤍",
+    text:`I miss you, too, more than words could ever explain🥺 Even when distance keeps us apart or life gets a little too busy, nothing could ever change how much you mean to me. No matter how far away you are, you'll always have a special place in my heart;) I find myself thinking about you in the middle of the day, wishing you were right here beside me. I look forward to the little moments we'll share again, the laughter, the conversations, and especially the hugs we've been missing^^ Until then, please remember that you're always on my mind and forever in my heart;) Iloveeeeyooouuuusoooomuchhhh, and I hope you never forget how much you mean to me^^`
+  },
+  {
+    title:"Open On Your Birthday 🎂",
+    text:`HAPPY 16TH BIRTHDAY, MADAM BABY!!! 🎉🎂🥳
+
+I can't believe you're already turning 16! Another year has passed, and I'm so happy to be celebrating my first special chapter of your life;) I hope this new year brings you endless happiness, genuine love, more opportunities, and countless reasons to smile. May you continue to grow into the person you've always dreamed of becoming, achieve the goals you've been working so hard for, and experience all the wonderful things life has to offer^^
+
+Always remember that you deserve every good thing that comes your way. Thank you for being the person you are and for bringing so much happiness into my life;) You make even the simplest moments feel special, and I'm genuinely grateful to have you in my life💓
+
+Here's to more birthdays, unforgettable memories, silly conversations, endless laughter, and beautiful memories together. I hope today reminds you of how loved, appreciated, and special you truly are^^
+
+Enjoy every second of your special day. You deserve nothing less than the best;)
+
+HAPPY 16TH BIRTHDAY ONCE AGAIN! I LOVE YOU SO, SO MUCH!!! 🤍`
+  }
+];
+
+function showOpenWhen(index) {
+  const note = openWhenNotes[index];
+
+  document.getElementById("openwhen-title").textContent = note.title;
+  document.getElementById("openwhen-text").textContent = note.text;
+
+  const message = document.getElementById("openwhen-message");
+  message.classList.remove("show");
+  void message.offsetWidth;
+  message.classList.add("show");
+
+  message.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+function closeOpenWhen() {
+  document.getElementById("openwhen-message").classList.remove("show");
+}
+
+const completed = {
+  memory:false,
+  fill:false,
+  sequence:false
+};
+
+function updateCompletion() {
+  const count = Object.values(completed).filter(Boolean).length;
+  document.getElementById("game-completion").textContent =
+    "Completed: " + count + " / 3 games";
+}
+
+function openGame(id) {
+  if (id==="memory-game") initMemoryGame();
+  goTo(id);
+}
+
+function checkGames() {
+  if (Object.values(completed).every(Boolean)) {
+    goTo("win");
+  } else {
+    const count = Object.values(completed).filter(Boolean).length;
+    document.getElementById("game-completion").textContent =
+      "You have completed " + count + " of 3 games. Keep going! ♡";
+  }
+}
+
+const memoryPhotos = ["photo1.jpg","photo2.jpg","photo3.jpg","photo4.jpg"];
+let memoryDeck = [];
+let firstCard = null;
+let secondCard = null;
+let memoryLock = false;
+let memoryMatches = 0;
+
+function initMemoryGame() {
+  if (completed.memory) return;
+
+  const board = document.getElementById("memory-board");
+
+  memoryDeck = [...memoryPhotos,...memoryPhotos]
+    .map((photo,index)=>({photo,id:index}));
+
+  memoryDeck.sort(()=>Math.random()-.5);
+
+  board.innerHTML = "";
+  firstCard = null;
+  secondCard = null;
+  memoryLock = false;
+  memoryMatches = 0;
+
+  document.getElementById("memory-status").textContent = "Matches: 0 / 4";
+
+  memoryDeck.forEach((card,index)=>{
+    const element = document.createElement("button");
+    element.className = "memory-card";
+    element.innerHTML =
+      '<span class="card-back">♡</span><img src="'+card.photo+'" alt="Memory">';
+    element.dataset.photo = card.photo;
+    element.onclick = ()=>flipMemoryCard(element);
+    board.appendChild(element);
+  });
+}
+
+function flipMemoryCard(card) {
+  if (memoryLock || card.classList.contains("flipped") ||
+      card.classList.contains("matched")) return;
+
+  card.classList.add("flipped");
+
+  if (!firstCard) {
+    firstCard = card;
+    return;
+  }
+
+  secondCard = card;
+  memoryLock = true;
+
+  if (firstCard.dataset.photo===secondCard.dataset.photo) {
+    firstCard.classList.add("matched");
+    secondCard.classList.add("matched");
+    memoryMatches++;
+
+    document.getElementById("memory-status").textContent =
+      "Matches: " + memoryMatches + " / 4";
+
+    firstCard = null;
+    secondCard = null;
+    memoryLock = false;
+
+    if (memoryMatches===4) {
+      completed.memory = true;
+      updateCompletion();
+      document.getElementById("memory-status").textContent =
+        "All pairs matched! Great job! ♡";
+      setTimeout(()=>goTo("games"),1100);
+    }
+  } else {
+    setTimeout(()=>{
+      firstCard.classList.remove("flipped");
+      secondCard.classList.remove("flipped");
+      firstCard = null;
+      secondCard = null;
+      memoryLock = false;
+    },850);
+  }
+}
+
+let heartTaps = 0;
+
+function tapHeart() {
+  if (completed.fill) return;
+
+  heartTaps = Math.min(heartTaps+1,15);
+
+  const heart = document.getElementById("fill-heart");
+  heart.textContent = "♥";
+  heart.classList.remove("pulse");
+  void heart.offsetWidth;
+  heart.classList.add("pulse");
+
+  document.getElementById("fill-status").textContent = heartTaps + " / 15 taps";
+  document.getElementById("fill-bar").style.width = (heartTaps/15*100)+"%";
+
+  if (heartTaps===15) {
+    completed.fill = true;
+    updateCompletion();
+    document.getElementById("fill-status").textContent = "Heart filled with love! 💗";
+    document.getElementById("tap-heart-btn").textContent = "Completed ✓";
+    setTimeout(()=>goTo("games"),1100);
+  }
+}
+
+let sequence = [];
+let playerSequence = [];
+let sequenceLevel = 1;
+let sequenceActive = false;
+let sequenceShowing = false;
+let sequenceRetryTimer = null;
+
+const sequenceEmojis = ["💗","🤍","💛","💚"];
+
+const sequenceLengths = [2,3,3];
+
+function startSequence() {
+  clearTimeout(sequenceRetryTimer);
+
+  sequenceLevel = 1;
+  completed.sequence = false;
+
+  document.getElementById("sequence-start").style.display = "none";
+  beginSequenceLevel();
+}
+
+function beginSequenceLevel() {
+  sequence = [];
+  playerSequence = [];
+  sequenceActive = false;
+  sequenceShowing = true;
+
+  const patternLength = sequenceLengths[sequenceLevel-1];
+
+  for (let i=0; i<patternLength; i++) {
+    sequence.push(Math.floor(Math.random()*4));
+  }
+
+  document.getElementById("sequence-status").textContent =
+    "Level " + sequenceLevel + " / 3";
+
+  document.getElementById("sequence-message").textContent =
+    "Watch the hearts...";
+
+  document.getElementById("sequence-display").innerHTML = "";
+
+  document.querySelectorAll(".sequence-buttons button").forEach(button=>{
+    button.disabled = true;
+  });
+
+  showSequence(0);
+}
+
+function showSequence(index) {
+  if (index>=sequence.length) {
+    sequenceShowing = false;
+    sequenceActive = true;
+
+    document.getElementById("sequence-message").textContent =
+      "Your turn! Repeat the hearts in order.";
+
+    document.querySelectorAll(".sequence-buttons button").forEach(button=>{
+      button.disabled = false;
+    });
+
+    return;
+  }
+
+  const display = document.getElementById("sequence-display");
+  display.innerHTML = "";
+
+  const heart = document.createElement("div");
+  heart.className = "sequence-heart";
+  heart.textContent = sequenceEmojis[sequence[index]];
+  heart.style.transform = "scale(1.25)";
+  display.appendChild(heart);
+
+  setTimeout(()=>{
+    display.innerHTML = "";
+    setTimeout(()=>showSequence(index+1),450);
+  },850);
+}
+
+function sequenceTap(number) {
+  if (!sequenceActive || sequenceShowing) return;
+
+  playerSequence.push(number);
+
+  const index = playerSequence.length-1;
+
+  if (playerSequence[index]!==sequence[index]) {
+    sequenceActive = false;
+
+    document.querySelectorAll(".sequence-buttons button").forEach(button=>{
+      button.disabled = true;
+    });
+
+    document.getElementById("sequence-message").textContent =
+      "That's okay! Let's try this level again. 💗";
+
+    document.getElementById("sequence-start").textContent = "Try Again";
+    document.getElementById("sequence-start").style.display = "inline-block";
+
+    document.getElementById("sequence-start").onclick = retrySequenceLevel;
+    return;
+  }
+
+  if (playerSequence.length===sequence.length) {
+    sequenceActive = false;
+
+    document.querySelectorAll(".sequence-buttons button").forEach(button=>{
+      button.disabled = true;
+    });
+
+    if (sequenceLevel<3) {
+      document.getElementById("sequence-message").textContent =
+        "Correct! Get ready for the next level! 💗";
+
+      sequenceLevel++;
+
+      sequenceRetryTimer = setTimeout(()=>{
+        beginSequenceLevel();
+      },1000);
+    } else {
+      completed.sequence = true;
+      updateCompletion();
+
+      document.getElementById("sequence-status").textContent = "Completed! ✓";
+      document.getElementById("sequence-message").textContent =
+        "You completed all 3 levels! Amazing! 🎉";
+
+      document.getElementById("sequence-display").innerHTML = "💗 🤍 💛";
+      document.getElementById("sequence-start").style.display = "none";
+
+      setTimeout(()=>{
+        goTo("games");
+        document.getElementById("game-completion").textContent =
+          "Completed: " + Object.values(completed).filter(Boolean).length + " / 3 games";
+      },1300);
+    }
+  }
+}
+
+function retrySequenceLevel() {
+  clearTimeout(sequenceRetryTimer);
+
+  document.getElementById("sequence-start").style.display = "none";
+  document.getElementById("sequence-start").textContent = "Start Game";
+  document.getElementById("sequence-start").onclick = startSequence;
+
+  beginSequenceLevel();
+}
+
+function createStars() {
+  const area = document.getElementById("stars");
+  if (area.children.length) return;
+
+  for (let i=0;i<65;i++) {
+    const star = document.createElement("span");
+    star.className = "star";
+    star.textContent = Math.random()>.5 ? "✦" : "·";
+    star.style.left = Math.random()*100+"%";
+    star.style.top = Math.random()*100+"%";
+    star.style.fontSize = (7+Math.random()*13)+"px";
+    star.style.animationDelay = Math.random()*3+"s";
+    area.appendChild(star);
+  }
+}
+
+function createConfetti() {
+  const colors = ["#f3a2bd","#c5a9e5","#ffe2a5","#a8cdb2","#ffffff"];
+
+  for (let i=0;i<55;i++) {
+    const piece = document.createElement("div");
+    piece.className = "confetti";
+    piece.style.left = Math.random()*100+"vw";
+    piece.style.width = (5+Math.random()*7)+"px";
+    piece.style.height = (7+Math.random()*10)+"px";
+    piece.style.borderRadius = Math.random()>.5 ? "50%" : "2px";
+    piece.style.background = colors[Math.floor(Math.random()*colors.length)];
+    piece.style.animationDuration = (3+Math.random()*4)+"s";
+    piece.style.animationDelay = Math.random()*1.5+"s";
+
+    document.body.appendChild(piece);
+    setTimeout(()=>piece.remove(),8500);
+  }
+}
+
+function replayExperience() {
+  audio.pause();
+  audio.currentTime = 0;
+
+  playButton.textContent = "▶";
+  musicCard.classList.remove("playing");
+  musicStatus.textContent = "Tap to play the song";
+
+  clearInterval(letterTimer);
+  clearTimeout(sequenceRetryTimer);
+
+  document.getElementById("envelope").classList.remove("open");
+  document.getElementById("letter-paper").classList.remove("show");
+  document.getElementById("typed-letter").textContent = "";
+
+  closeOpenWhen();
+
+  heartTaps = 0;
+  completed.memory = false;
+  completed.fill = false;
+  completed.sequence = false;
+
+  document.getElementById("fill-heart").textContent = "♡";
+  document.getElementById("fill-status").textContent = "0 / 15 taps";
+  document.getElementById("fill-bar").style.width = "0%";
+  document.getElementById("tap-heart-btn").textContent = "Tap the Heart ♡";
+
+  sequenceLevel = 1;
+  sequence = [];
+  playerSequence = [];
+  sequenceActive = false;
+  sequenceShowing = false;
+
+  document.getElementById("sequence-start").textContent = "Start Game";
+  document.getElementById("sequence-start").onclick = startSequence;
+  document.getElementById("sequence-start").style.display = "inline-block";
+  document.getElementById("sequence-status").textContent = "Level 1 / 3";
+  document.getElementById("sequence-message").textContent = "Press Start to begin.";
+  document.getElementById("sequence-display").innerHTML = "";
+
+  document.querySelectorAll(".sequence-buttons button").forEach(button=>{
+    button.disabled = false;
+  });
+
+  updateCompletion();
+
+  allScenes.forEach(scene=>scene.classList.remove("active"));
+  document.getElementById("welcome").style.display = "flex";
+
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
